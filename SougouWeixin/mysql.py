@@ -33,7 +33,6 @@ class SouGouMysql():
         :param data:
         :return:
         """
-        table = 'articles'
         keys = ', '.join(data.keys())
         values = ', '.join(['%s'] * len(data))
         sql_query = 'insert into %s (%s) values (%s)' % (table, keys, values)
